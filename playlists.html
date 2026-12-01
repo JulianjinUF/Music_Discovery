@@ -13,47 +13,36 @@
   <nav>
     <a href="index.html">Home</a>
     <a href="playlists.html">Playlists</a>
+    <a href="favorites.html">Favorites</a>
     <a href="history.html">History</a>
   </nav>
 
-  <!-- CREATE A PLAYLIST -->
+  <div id="player"></div>
+
   <h2>Create a Playlist</h2>
-  <form action="#" method="get" id="playlist-form">
-    <input type="text" id="playlist-name" placeholder="Enter a playlist name">
+
+  <form id="playlist-form">
+    <input
+      type="text"
+      id="playlist-name"
+      placeholder="Enter a playlist name"
+      required
+    >
     <button type="submit">Create</button>
   </form>
 
-  <!-- PLAYLISTS -->
-  <h2>Playlists Created</h2>
-  <div id="playlist-list">
+  <h2>Your Playlists</h2>
+  <div id="playlist-list"></div>
 
-    <div class="playlist">
-      <div class="playlist-image"></div>
-      <h3>Study Songs</h3>
-      <p>5 songs</p>
-    </div>
+  <section id="selected-playlist" hidden>
+    <h2 id="selected-playlist-name"></h2>
+    <div id="playlist-songs"></div>
+  </section>
 
-    <div class="playlist">
-      <div class="playlist-image"></div>
-      <h3>Workout</h3>
-      <p>8 songs</p>
-    </div>
-
-    <div class="playlist">
-      <div class="playlist-image"></div>
-      <h3>Road Trip</h3>
-      <p>12 songs</p>
-    </div>
-
-  </div>
-
-  <!-- FAVORITES -->
-  <h2>Favorites</h2>
-  <ul id="favorites-list">
-    <li>Favorite Song 1 - Artist 1</li>
-    <li>Favorite Song 2 - Artist 2</li>
-    <li>Favorite Song 3 - Artist 3</li>
-  </ul>
+  <script src="js/script.js"></script>
+  <script src="js/playlists.js"></script>
+  <script src="js/history.js"></script>
+  <script src="js/youtube.js"></script>
 
 </body>
 </html>
