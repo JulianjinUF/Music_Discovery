@@ -14,9 +14,9 @@
   <nav>
     <a href="index.html">Home</a>
     <a href="playlists.html">Playlists</a>
+    <a href="favorites.html">Favorites</a>
     <a href="history.html">History</a>
   </nav>
-
 
   <!-- SEARCH -->
   <form id="searchForm">
@@ -28,63 +28,63 @@
     <button type="submit">Search</button>
   </form>
 
+  <!-- YOUTUBE -->
+  <h2>Play from YouTube</h2>
 
-  <!-- VIDEO PLAYER -->
+  <form id="youtube-form">
+    <input
+      type="url"
+      id="youtube-link"
+      placeholder="Paste YouTube link"
+      required
+    >
+
+    <input
+      type="text"
+      id="youtube-title"
+      placeholder="Song title"
+    >
+
+    <input
+      type="text"
+      id="youtube-artist"
+      placeholder="Artist name"
+    >
+
+    <button type="submit">Load Video</button>
+  </form>
+
+  <div id="youtube-results"></div>
+
+  <!-- MUSIC PLAYER -->
   <div id="player"></div>
-
 
   <!-- SEARCH RESULTS -->
   <h2>Search Results</h2>
   <div id="searchResults"></div>
 
-
-    <!-- TRENDING -->
+  <!-- TRENDING -->
   <h2>Top 3 Trending</h2>
-  <div id="trendingSongs">
-    <div class="video">
-      <div>
-        <h3>Trending Song 1</h3>
-        <p>Artist 1</p>
-      </div>
-    </div>
-    <div class="video">
-      <div>
-        <h3>Trending Song 2</h3>
-        <p>Artist 2</p>
-      </div>
-    </div>
-    <div class="video">
-      <div>
-        <h3>Trending Song 3</h3>
-        <p>Artist 3</p>
-      </div>
-    </div>
-  </div>
+  <div id="trendingSongs"></div>
 
-  <!-- RECENT PLAYLIST -->
-  <h2>Recently Played Playlist</h2>
-  <div id="recent-playlist">
-    <div class="playlist">
-      <div class="playlist-image"></div>
-      <h3><a href="playlists.html">Study Songs</a></h3>
-      <p>5 songs</p>
-    </div>
-  </div>
-  <p><a href="playlists.html">See all your playlists</a></p>
+  <!-- PLAYLISTS -->
+  <h2>Your Playlists</h2>
+  <div id="recent-playlist"></div>
 
+  <p>
+    <a href="playlists.html">See all your playlists</a>
+  </p>
 
   <!-- HISTORY PREVIEW -->
-  <h2>History</h2>
-  <ol id="history-preview">
-    <li>Song 1 - Artist 1</li>
-    <li>Song 2 - Artist 2</li>
-    <li>Song 3 - Artist 3</li>
-    <li>Song 4 - Artist 4</li>
-    <li>Song 5 - Artist 5</li>
-  </ol>
+  <h2>Recently Played Songs</h2>
+  <ol id="history-preview"></ol>
+
   <a href="history.html" class="button-link">Show more</a>
 
-
   <script src="js/script.js"></script>
+  <script src="js/playlists.js"></script>
+  <script src="js/history.js"></script>
+  <script src="js/youtube.js"></script>
+
 </body>
 </html>
